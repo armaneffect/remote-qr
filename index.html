@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remote QR - Send from your phone to your PC</title>
+    <meta name="description" content="Remote QR sends links, text, files and scanned codes from your Android phone to your Windows PC over local Wi-Fi.">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#F4EFE6] text-[#1F4A47] antialiased">
+
+    <!-- ============ Navbar ============ -->
+    <header class="sticky top-0 z-20 border-b border-[#E0D9CB] bg-[#F4EFE6]/90 backdrop-blur">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+            <a href="#top" class="flex items-center gap-3">
+                <img src="/image/logo.png" alt="Remote QR logo" class="h-10 w-10 rounded-xl">
+                <span class="font-serif text-xl font-semibold">Remote QR</span>
+            </a>
+            <div class="hidden gap-8 text-sm font-medium md:flex">
+                <a href="#features" class="hover:text-[#C59B5F]">Features</a>
+                <a href="#how-to-setup" class="hover:text-[#C59B5F]">Setup</a>
+                <a href="#how-to-use" class="hover:text-[#C59B5F]">How to use</a>
+                <a href="#about" class="hover:text-[#C59B5F]">About</a>
+            </div>
+            <a href="#download" class="rounded-full bg-[#1F4A47] px-5 py-2 text-sm font-semibold text-[#FBF8F2] hover:bg-[#183D3A]">
+                Download
+            </a>
+        </nav>
+    </header>
+
+    <!-- ============ Hero ============ -->
+    <section id="top" class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-2">
+        <div>
+            <p class="mb-4 inline-block rounded-full bg-[#E5EEE7] px-4 py-1 text-sm font-semibold text-[#1F4A47]">
+                Version 1.0 · Windows and Android
+            </p>
+            <h1 class="font-serif text-5xl font-semibold leading-tight md:text-6xl">
+                Send from your phone to your PC, instantly.
+            </h1>
+            <p class="mt-6 text-lg leading-relaxed text-[#6B7A77]">
+                Links, text, files and scanned codes go from your Android phone straight to your Windows PC over your
+                local Wi-Fi. No internet needed, no account to create.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+                <a href="/exe-setup/RemoteQR-Setup.exe" download
+                   class="inline-flex items-center gap-2 rounded-full bg-[#1F4A47] px-7 py-3.5 font-semibold text-[#FBF8F2] shadow-lg hover:bg-[#183D3A]">
+                    <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" x2="12" y1="15" y2="3"/>
+                    </svg>
+                    Download for Windows
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.remoteqr.app" target="_blank" rel="noopener"
+                   class="inline-flex items-center gap-2 rounded-full border-2 border-[#1F4A47] px-7 py-3.5 font-semibold hover:bg-[#1F4A47] hover:text-[#FBF8F2]">
+                    <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="6 3 20 12 6 21 6 3"/>
+                    </svg>
+                    Get it on Google Play
+                </a>
+            </div>
+        </div>
+
+        <!-- Mockup -->
+        <div class="relative mx-auto w-full max-w-sm">
+            <div class="absolute -inset-6 rounded-[2.5rem] bg-[#E5EEE7] blur-2xl"></div>
+            <div class="relative rounded-[2.5rem] border-8 border-[#1F4A47] bg-[#FBF8F2] p-6 shadow-2xl">
+                <div class="mb-5 flex items-center gap-3">
+                    <img src="/image/logo.png" alt="" class="h-9 w-9 rounded-lg">
+                    <span class="font-serif text-lg font-semibold">Remote QR</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="rounded-2xl bg-[#1F4A47] p-5 text-[#FBF8F2]">
+                        <p class="text-sm opacity-80">Text</p>
+                    </div>
+                    <div class="rounded-2xl bg-[#F4EFE6] p-5">
+                        <p class="text-sm text-[#6B7A77]">Files</p>
+                    </div>
+                    <div class="rounded-2xl bg-[#F4EFE6] p-5">
+                        <p class="text-sm text-[#6B7A77]">Documents</p>
+                    </div>
+                    <div class="rounded-2xl bg-[#1F4A47] p-5 text-[#FBF8F2]">
+                        <p class="text-sm opacity-80">Scan QR</p>
+                    </div>
+                </div>
+                <div class="mt-4 flex items-center gap-2 rounded-xl bg-[#E5EEE7] px-4 py-3 text-sm">
+                    <span class="h-2.5 w-2.5 rounded-full bg-[#218653]"></span>
+                    Connected to ARMAN-COMPUTER
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Features ============ -->
+    <section id="features" class="bg-[#FBF8F2] py-20">
+        <div class="mx-auto max-w-6xl px-6">
+            <h2 class="font-serif text-4xl font-semibold">Everything you need, nothing you don't</h2>
+            <p class="mt-3 max-w-2xl text-[#6B7A77]">Built for everyday sharing between your phone and your computer.</p>
+
+            <div class="mt-12 grid gap-6 md:grid-cols-3">
+                <div class="rounded-3xl border border-[#E0D9CB] bg-[#F4EFE6] p-8">
+                    <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#1F4A47] text-xl text-[#FBF8F2]">🔗</div>
+                    <h3 class="text-lg font-semibold">Links and text</h3>
+                    <p class="mt-2 text-[#6B7A77]">Open a link on your PC or copy text to its clipboard in one tap.</p>
+                </div>
+                <div class="rounded-3xl border border-[#E0D9CB] bg-[#F4EFE6] p-8">
+                    <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#C59B5F] text-xl text-[#FBF8F2]">📁</div>
+                    <h3 class="text-lg font-semibold">Files and documents</h3>
+                    <p class="mt-2 text-[#6B7A77]">Send photos, videos and files up to 200 MB. Scan a paper document and send it as PDF.</p>
+                </div>
+                <div class="rounded-3xl border border-[#E0D9CB] bg-[#F4EFE6] p-8">
+                    <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#218653] text-xl text-[#FBF8F2]">📱</div>
+                    <h3 class="text-lg font-semibold">Many PCs, one phone</h3>
+                    <p class="mt-2 text-[#6B7A77]">Pair more than one computer and choose which one receives what you send.</p>
+                </div>
+                <div class="rounded-3xl border border-[#E0D9CB] bg-[#F4EFE6] p-8">
+                    <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#1F4A47] text-xl text-[#FBF8F2]">🔒</div>
+                    <h3 class="text-lg font-semibold">Private by design</h3>
+                    <p class="mt-2 text-[#6B7A77]">Transfers stay on your local network. Only paired devices can send, and every message is signed.</p>
+                </div>
+                <div class="rounded-3xl border border-[#E0D9CB] bg-[#F4EFE6] p-8">
+                    <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#C59B5F] text-xl text-[#FBF8F2]">🖥️</div>
+                    <h3 class="text-lg font-semibold">Lives in your tray</h3>
+                    <p class="mt-2 text-[#6B7A77]">Start with Windows and stay out of the way in the system tray.</p>
+                </div>
+                <div class="rounded-3xl border border-[#E0D9CB] bg-[#F4EFE6] p-8">
+                    <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#218653] text-xl text-[#FBF8F2]">🕘</div>
+                    <h3 class="text-lg font-semibold">History on the PC</h3>
+                    <p class="mt-2 text-[#6B7A77]">Every link, text and file you receive is listed on the PC, so you can find it later.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Download ============ -->
+    <section id="download" class="mx-auto max-w-6xl px-6 py-20">
+        <div class="grid gap-6 md:grid-cols-2">
+            <div class="rounded-3xl bg-[#1F4A47] p-10 text-[#FBF8F2]">
+                <p class="text-sm font-semibold uppercase tracking-widest text-[#C59B5F]">Windows</p>
+                <h3 class="mt-3 font-serif text-3xl font-semibold">Remote QR for PC</h3>
+                <p class="mt-3 opacity-90">Version 1.0 · Windows 10 or newer · Installer (.exe)</p>
+                <a href="/exe-setup/RemoteQR-Setup.exe" download
+                   class="mt-8 inline-block rounded-full bg-[#F4EFE6] px-7 py-3.5 font-semibold text-[#1F4A47] hover:bg-white">
+                    Download RemoteQR-Setup.exe
+                </a>
+            </div>
+            <div class="rounded-3xl border-2 border-[#1F4A47] bg-[#FBF8F2] p-10">
+                <p class="text-sm font-semibold uppercase tracking-widest text-[#C59B5F]">Android</p>
+                <h3 class="mt-3 font-serif text-3xl font-semibold">Remote QR for Phone</h3>
+                <p class="mt-3 text-[#6B7A77]">Available on Google Play · Android</p>
+                <a href="https://play.google.com/store/apps/details?id=com.remoteqr.app" target="_blank" rel="noopener"
+                   class="mt-8 inline-block rounded-full bg-[#1F4A47] px-7 py-3.5 font-semibold text-[#FBF8F2] hover:bg-[#183D3A]">
+                    Get it on Google Play
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ How to setup ============ -->
+    <section id="how-to-setup" class="bg-[#FBF8F2] py-20">
+        <div class="mx-auto max-w-6xl px-6">
+            <h2 class="font-serif text-4xl font-semibold">How to set up</h2>
+            <p class="mt-3 text-[#6B7A77]">Five quick steps. You only do this once for each PC.</p>
+            <ol class="mt-12 grid gap-6 md:grid-cols-5">
+                <li class="rounded-3xl bg-[#F4EFE6] p-6">
+                    <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#1F4A47] font-semibold text-[#FBF8F2]">1</span>
+                    <h3 class="mt-4 font-semibold">Install on PC</h3>
+                    <p class="mt-2 text-sm text-[#6B7A77]">Run RemoteQR-Setup.exe and finish the installer.</p>
+                </li>
+                <li class="rounded-3xl bg-[#F4EFE6] p-6">
+                    <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#1F4A47] font-semibold text-[#FBF8F2]">2</span>
+                    <h3 class="mt-4 font-semibold">Install on phone</h3>
+                    <p class="mt-2 text-sm text-[#6B7A77]">Get Remote QR from Google Play on your Android phone.</p>
+                </li>
+                <li class="rounded-3xl bg-[#F4EFE6] p-6">
+                    <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#1F4A47] font-semibold text-[#FBF8F2]">3</span>
+                    <h3 class="mt-4 font-semibold">Connect to Wi-Fi</h3>
+                    <p class="mt-2 text-sm text-[#6B7A77]">Make sure the PC and phone are on the same Wi-Fi network.</p>
+                </li>
+                <li class="rounded-3xl bg-[#F4EFE6] p-6">
+                    <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#1F4A47] font-semibold text-[#FBF8F2]">4</span>
+                    <h3 class="mt-4 font-semibold">Show the PC code</h3>
+                    <p class="mt-2 text-sm text-[#6B7A77]">On the PC, open <strong>Pair Device</strong> to show the pairing QR code.</p>
+                </li>
+                <li class="rounded-3xl bg-[#F4EFE6] p-6">
+                    <span class="flex h-10 w-10 items-center justify-center rounded-full bg-[#1F4A47] font-semibold text-[#FBF8F2]">5</span>
+                    <h3 class="mt-4 font-semibold">Scan to pair</h3>
+                    <p class="mt-2 text-sm text-[#6B7A77]">On your phone, tap <strong>+</strong> and scan the code. Done.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ============ How to use ============ -->
+    <section id="how-to-use" class="mx-auto max-w-6xl px-6 py-20">
+        <h2 class="font-serif text-4xl font-semibold">How to use</h2>
+        <p class="mt-3 text-[#6B7A77]">Once paired, sending takes a few taps.</p>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+            <div class="rounded-3xl border border-[#E0D9CB] bg-[#FBF8F2] p-8">
+                <h3 class="text-xl font-semibold">Send a link</h3>
+                <p class="mt-3 text-[#6B7A77]">Share a link from any app to Remote QR, or scan a QR code. Choose your PC, and the link opens on it.</p>
+            </div>
+            <div class="rounded-3xl border border-[#E0D9CB] bg-[#FBF8F2] p-8">
+                <h3 class="text-xl font-semibold">Send text</h3>
+                <p class="mt-3 text-[#6B7A77]">Open the Text page, type or paste, then tap your PC. The text is copied to its clipboard.</p>
+            </div>
+            <div class="rounded-3xl border border-[#E0D9CB] bg-[#FBF8F2] p-8">
+                <h3 class="text-xl font-semibold">Send files</h3>
+                <p class="mt-3 text-[#6B7A77]">Tap Files, pick one or more files, then choose your PC. They are saved in your download folder on the PC.</p>
+            </div>
+            <div class="rounded-3xl border border-[#E0D9CB] bg-[#FBF8F2] p-8">
+                <h3 class="text-xl font-semibold">Scan a document</h3>
+                <p class="mt-3 text-[#6B7A77]">Tap Documents to scan paper with your camera. The scan is sent as a PDF.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section id="about" class="bg-[#1F4A47] py-20 text-[#FBF8F2]">
+        <div class="mx-auto grid max-w-6xl gap-10 px-6 md:grid-cols-2">
+            <div>
+                <h2 class="font-serif text-4xl font-semibold">About Remote QR</h2>
+                <p class="mt-6 leading-relaxed opacity-90">
+                    Remote QR was made to remove the small annoyances of moving things between a phone and a computer.
+                    Instead of emailing yourself a link or plugging in a cable, you send it in a tap. It works on your
+                    own Wi-Fi and does not depend on a cloud service.
+                </p>
+            </div>
+            <div class="space-y-4">
+                <div class="rounded-2xl bg-[#183D3A] p-5">
+                    <p class="text-sm text-[#C59B5F]">Current version</p>
+                    <p class="mt-1 text-lg font-semibold">1.0</p>
+                </div>
+                <div class="rounded-2xl bg-[#183D3A] p-5">
+                    <p class="text-sm text-[#C59B5F]">Platforms</p>
+                    <p class="mt-1 text-lg font-semibold">Windows 10+ · Android</p>
+                </div>
+                <div class="rounded-2xl bg-[#183D3A] p-5">
+                    <p class="text-sm text-[#C59B5F]">Developer</p>
+                    <p class="mt-1 text-lg font-semibold">Arman Khan</p>
+                </div>
+                <div class="rounded-2xl bg-[#183D3A] p-5">
+                    <p class="text-sm text-[#C59B5F]">Contact</p>
+                    <a href="mailto:aharmankhan333@gmail.com" class="mt-1 block text-lg font-semibold underline">aharmankhan333@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Footer ============ -->
+    <footer class="border-t border-[#E0D9CB] bg-[#F4EFE6]">
+        <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-[#6B7A77] md:flex-row">
+            <p>© 2026 Remote QR. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a href="privacy-policy.html" class="hover:text-[#C59B5F]">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-[#C59B5F]">Terms and Conditions</a>
+                <a href="mailto:ahar" class="hover:text-[#C59B5F]">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
